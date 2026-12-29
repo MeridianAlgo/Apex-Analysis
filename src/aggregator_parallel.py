@@ -7,7 +7,7 @@ Optimized version of aggregator.py with:
 - Progress tracking
 """
 from datetime import datetime
-from typing import Any, Dict, List, Union
+from typing import Any, Dict, List, Optional, Union
 
 from src.aggregator import (
     _analyze_single_ticker,
